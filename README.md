@@ -43,6 +43,8 @@ with no login, no key and no network.
 
 ```bash
 npm install
+npm run build
+npm link   # puts the `imagegen` command on your PATH
 ```
 
 Browser backends need a one-off interactive login; the local backend downloads `sd.cpp` and a model
@@ -52,13 +54,16 @@ on first use (about 2 GB, or ~5 GB for FLUX.2 Klein 4B).
 
 ```bash
 # Log in once to a browser backend (opens a headed browser)
-npm start -- login --backend gemini
+imagegen login --backend gemini
 
 # Generate
-npm start -- "a lighthouse in a storm" --backend gemini
+imagegen generate --prompt "a lighthouse in a storm" --backend gemini
 
 # Or locally, with no login at all
-npm start -- "a lighthouse in a storm" --backend local
+imagegen generate --prompt "a lighthouse in a storm" --backend local
+
+# Without npm link, run from the checkout instead
+npm run dev -- generate --prompt "a lighthouse in a storm" --backend local
 ```
 
 ## 🎯 Problem statement
