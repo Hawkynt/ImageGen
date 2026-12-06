@@ -19,6 +19,8 @@
 
 > A tool exposable to AI agents (via MCP, CLI, or function-call interface) that generates high-quality images from text prompts with optional image input — at zero cost — by browser-automating free web interfaces (Google Gemini, ChatGPT/DALL-E) or running local models via [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp).
 
+![ImageGen](docs/hero.svg)
+
 ---
 
 ## 🧭 Vision
